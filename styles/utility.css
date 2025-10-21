@@ -1,0 +1,12 @@
+.container { /* Mobile */
+  --max-width: 375px;
+  width: min(var(--max-width), 100% - var(--px-lg) * 2); /* Largura máxima de 375px (mobile) ou 1280px (desktop) */
+  margin-inline: auto;
+  border: solid violet;
+}
+
+@media (width >= 80em) {     /* Em telas grandes (≥1280px), muda o máximo para 1280px */
+  .container {
+    --max-width: 80rem;       /* Desktop = 1280px */
+  }
+}

@@ -1,5 +1,1 @@
-header {
-  & a:first-child {
-    margin-right: auto;
-  }
-}
+header a:first-child { margin-right: auto; }

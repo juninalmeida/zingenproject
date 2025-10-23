@@ -96,6 +96,11 @@ ul[role="list"] {
   list-style: none; /* Definir obrigatoriamente usando o role para forçar uma lista */
 }
 
+img {
+  max-width: 100%;
+  display: inline-block;
+}
+
 @media (width >= 80em) {  /* ajustando responsividade em outros dispositivos */
   :root {
     --fs-lg: 2rem;

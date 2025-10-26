@@ -106,7 +106,7 @@
 
     .btn-md {
       padding: .75rem 1.5rem;
-      font-size: var(--ff-sans);
+      /* font-size: var(--ff-sans); */
     }
 
     & .card:nth-child(3) .separator {

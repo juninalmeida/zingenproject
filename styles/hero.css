@@ -1,7 +1,7 @@
 #hero {
   text-align: center;
 
-  & img [src*="music"] {
+  & img[src*="music"] {
     width: 12.875rem;
   }
 
@@ -26,7 +26,7 @@
     background: url(../assets/ilustration-desktop.svg) no-repeat bottom center/contain;
     padding-bottom: 15rem;
     
-    & img [src*="music"] {
+    & img[src*="music"] {
       width: 25.75rem;
     }
 
